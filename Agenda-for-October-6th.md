@@ -1,4 +1,5 @@
 ### Things to do for next week
 - Object oriented analysis
-- Possibly task breakdown (along with storyboarding and UI)
-- Move these into the task backlog
+- Task breakdown 
+- Start storyboarding and UI mockup
+- Start product backlog
