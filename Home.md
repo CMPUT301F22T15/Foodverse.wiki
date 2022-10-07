@@ -1,3 +1,4 @@
+** CMPUT301F22T15 Team **
 | Team Member | GitHub Username |
 |-------------|-----------------|
 | Rucha Acharya | acharyarucha |
