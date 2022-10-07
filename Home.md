@@ -10,3 +10,4 @@
 
 # Agendas and Meeting Notes
 - [Agenda 2022-10-06](https://github.com/CMPUT301F22T15/Foodverse/wiki/Agenda-for-October-6th)
+- [Meeting Notes 2022-10-06](https://github.com/CMPUT301F22T15/Foodverse/wiki/Meeting-Notes-for-October-6th)
