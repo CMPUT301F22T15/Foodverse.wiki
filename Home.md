@@ -1,4 +1,4 @@
-***CMPUT301F22T15 Team***
+#CMPUT301F22T15 Team
 | Team Member | GitHub Username |
 |-------------|-----------------|
 | Rucha Acharya | acharyarucha |
@@ -8,4 +8,5 @@
 | Pranj Patel | Ppatel122 |
 | Tyler Sadler | tylers-ualberta |
 
-**Agendas and Meeting Notes**
+#Agendas and Meeting Notes
+- [Agenda 2022-10-06](https://github.com/CMPUT301F22T15/Foodverse/wiki/Agenda-for-October-6th)
