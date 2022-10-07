@@ -1,1 +1,7 @@
-Initialization of page
+- All group members updated GitHub page according to Project Part 1.
+- Aaron and Rucha are working on CRC cards for Project Part 2.
+- Tyler, Pranj and Cole are working on UI Mockup and Storyboarding for Project Part 2.
+- Ethan is working on the product backlog for Project Part 2.
+- Risk analysis for product backlog should be done on a relative scale, and based on how important it is to app functionality.
+- Ensure that all team members contribute to each portion of the project, even if it is just conceptual help, say suggesting a class.
+- Make sure to log all communication relevant to open issues on the project on GitHub.
