@@ -7,3 +7,4 @@
 - Ensure that all team members contribute to each portion of the project, even if it is just conceptual help, say suggesting a class.
 - Make sure to log all communication relevant to open issues on the project on GitHub.
 - Make sure to be more specific when logging meeting notes and agenda items.
+- The (group discord link)[https://discord.gg/x6scXUHA].
