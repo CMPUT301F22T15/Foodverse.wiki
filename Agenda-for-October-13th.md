@@ -6,7 +6,7 @@ Questions to clarify with the client:
 - What are the recipe categories?
 - "I want to scale my recipes to adjust the number of servings for the meal plan.". Can you scale the number of servings if the ingredients are chosen from storage?
 - Can we add owned ingredients to a pre-existing recipe (improvising)?
-- Can we add ingredients that we do not own to the custom recipes? [US 02.02.01](https://github.com/CMPUT301F22T15/Foodverse/issues/8)
+- [US 02.02.01](https://github.com/CMPUT301F22T15/Foodverse/issues/8): Can we add ingredients that we do not own to the custom recipes?
 - Can units also be informal, like "bags" or "cans"?
 
 Things to do:
