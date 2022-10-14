@@ -1,5 +1,5 @@
 ![Ingredients](https://github.com/CMPUT301F22T15/Foodverse/blob/main/doc/ui_mockups/IngredientList.PNG)
 ![Recipes](https://github.com/CMPUT301F22T15/Foodverse/blob/main/doc/ui_mockups/RecipeList.PNG)
 ![MealPlan](https://github.com/CMPUT301F22T15/Foodverse/blob/main/doc/ui_mockups/MealPlan.PNG)
-![ShoppingList](https://github.com/CMPUT301F22T15/Foodverse/blob/main/doc/ui_mockups/ShoppingList.png)
+![ShoppingList](https://github.com/CMPUT301F22T15/Foodverse/blob/main/doc/ui_mockups/Shopping%20List.PNG)
 ![NavPaths](https://github.com/CMPUT301F22T15/Foodverse/blob/main/doc/ui_mockups/NavigationPaths.PNG)
