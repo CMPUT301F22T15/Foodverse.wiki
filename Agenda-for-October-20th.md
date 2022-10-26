@@ -8,6 +8,7 @@
 - Can we add owned ingredients to a pre-existing recipe (improvising)?
 - [US 02.02.01](https://github.com/CMPUT301F22T15/Foodverse/issues/8): Can we add ingredients that we do not own to the custom recipes?
 - [US 01.01.01](https://github.com/CMPUT301F22T15/Foodverse/issues/14) and [US 02.02.01](https://github.com/CMPUT301F22T15/Foodverse/issues/8): Can units also be informal, like "bags" or "cans"?
+- [US 03.02.01](https://github.com/CMPUT301F22T15/Foodverse/issues/20): Can we scale by floating points (i.e. 1.5x a meal)?
 
 # For next week:
 - Continue work on issues marked for project part 3.
