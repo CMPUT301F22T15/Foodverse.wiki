@@ -3,6 +3,7 @@
 - A README should be added. 
 
 Answers to the questions from today's meeting
+
 How do I get the # of servings for a meal if the ingredients are chosen from storage? If there is no recipe, then there is no need to set a number of servings.
 
 Should we force the user to make a recipe when choosing a meal from their ingredients? No, a meal can contain just ingredients. 
