@@ -16,3 +16,4 @@
 - [Agenda 2022-10-20](https://github.com/CMPUT301F22T15/Foodverse/wiki/Agenda-for-October-20th)
 - [Meeting Notes 2022-10-20](https://github.com/CMPUT301F22T15/Foodverse/wiki/Meeting-Notes-for-October-20)
 - [Agenda 2022-10-27](https://github.com/CMPUT301F22T15/Foodverse/wiki/Agenda-2022-10-27)
+- [Meeting Notes 2022-10-27](https://github.com/CMPUT301F22T15/Foodverse/wiki/Meeting-Notes-2022-10-27)
