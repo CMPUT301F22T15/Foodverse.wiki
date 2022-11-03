@@ -6,5 +6,6 @@
 ![Link to Owned Ingredient CRC Card](https://github.com/CMPUT301F22T15/Foodverse/blob/main/doc/crc_cards/OwnedIngredientCRC.png)
 ![Link to Recipe CRC Card](https://github.com/CMPUT301F22T15/Foodverse/blob/main/doc/crc_cards/RecipeCRC.png)
 ![Link to Shopping List CRC Card](https://github.com/CMPUT301F22T15/Foodverse/blob/main/doc/crc_cards/ShoppingListCRC.png)
+![Link to App CRC Card](https://raw.githubusercontent.com/CMPUT301F22T15/Foodverse/main/doc/crc_cards/AppCRC.PNG)
 
 
