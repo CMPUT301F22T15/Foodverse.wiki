@@ -1,1 +1,8 @@
--
+- Intent testing must be done for the part 3 submission.
+- Separate tests must be made for each class.
+- In the recipe UI, users should be able to make their own categories. 
+- A demo of the app will be conducted during the next meeting.
+- A presentation can be conducted alongside the demo if we would like to practice for the final presentation, but it is not mandatory.
+- In the UI mockups, only show what is necessary. The mockups should be separate from the storyboard.
+- Branches should be created based on issues.
+- After a build of the app fails, create a new issue for the failure. 
