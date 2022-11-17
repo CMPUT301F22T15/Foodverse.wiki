@@ -1,0 +1,2 @@
+- Present Part 3 submission.
+- Start assigning work for part 4.
