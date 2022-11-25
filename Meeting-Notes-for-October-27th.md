@@ -16,7 +16,7 @@ Should we force the user to make a recipe when choosing a meal from their ingred
 
 "I want to scale my recipes to adjust the number of servings for the meal plan.". Can you scale the number of servings if the ingredients are chosen from storage? Scaling meals is just for recipes. 
 
-Can we add owned ingredients to a pre-existing recipe (improvising)? Owned ingredients can be added to a meal alongside a recipe. 
+Can we add owned ingredients to a pre-existing recipe (improvising)? **Owned ingredients can be added to a meal alongside a recipe.** 
 
 [US 02.02.01](https://github.com/CMPUT301F22T15/Foodverse/issues/8): Can we add ingredients that we do not own to the custom recipes? Unowned ingredients can be added to a meal alongside a recipe. 
 
