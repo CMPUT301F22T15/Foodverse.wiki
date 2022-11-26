@@ -20,3 +20,4 @@
 - [Agenda 2022-11-03](https://github.com/CMPUT301F22T15/Foodverse/wiki/Agenda-2022-11-03)
 - [Meeting Notes 2022-11-03](https://github.com/CMPUT301F22T15/Foodverse/wiki/Meeting-Notes-for-November-3rd)
 - [Agenda 2022-11-17](https://github.com/CMPUT301F22T15/Foodverse/wiki/Agenda-For-November-17th)
+- [Meeting Notes 2022-11-17](https://github.com/CMPUT301F22T15/Foodverse/wiki/Meeting-Notes-2022-11-17)
